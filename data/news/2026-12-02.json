@@ -1,0 +1,61 @@
+[
+  {
+    "source": "TechCrunch",
+    "title_th": "Anthropic เบรกตัวเอง เลื่อนเทรนโมเดลรุ่นถัดไปอย่างน้อย 6 สัปดาห์ ย้ายคนกว่า 100 คนไปทำงานด้านความปลอดภัย",
+    "summary_th": "Dario Amodei ซีอีโอ Anthropic เขียนบทความประกาศเลื่อนการ pretrain โมเดลรุ่นใหม่จากเดือนพฤศจิกายนไปเป็นมกราคม 2027 เพื่อใช้เวลาเสริมระบบป้องกันการขโมยน้ำหนักโมเดลและยกระดับงาน alignment โดยย้ายวิศวกรกว่า 100 คนจากทีม RL, pretraining และ inference ไปทำงานด้านความปลอดภัย การเฝ้าระวัง และ safeguards แทน เขาย้ำว่าไม่ได้เกิดจากเหตุร้ายใด เป็นการป้องกันไว้ก่อน และถ้าถึงมกราคมยังไม่พอใจจะเลื่อนต่ออีก พร้อมเรียกร้องให้มีกฎหมายชะลอการแข่งขันระดับแนวหน้า เช่น ให้รอ 60-90 วันก่อนใช้โมเดลใหม่ไปช่วยพัฒนาโมเดลรุ่นต่อไป",
+    "category": "policy",
+    "importance": "major",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+  },
+  {
+    "source": "OpenAI",
+    "title_th": "OpenAI เสนอให้วงการตั้ง 'เพดานความฉลาด' ของซูเปอร์อินเทลลิเจนซ์ เพื่อให้มนุษย์ยังคุมอนาคตได้",
+    "summary_th": "Sam Altman และ Greg Brockman เผยแพร่บทความ \"People must remain in control of the future\" เสนอหลักการสองข้อให้ทุกแล็บใช้ร่วมกัน คือ จำกัดว่า AI จะฉลาดเหนือคนได้แค่ไหน (ขยายเพดานได้เมื่อมั่นใจเรื่องความปลอดภัยมากขึ้น) และต้องพิสูจน์ว่ามีมาตรการป้องกันเพียงพอก่อนข้ามแต่ละขั้น โดยขั้นแรกคือต้องเฝ้าดูพฤติกรรมโมเดลได้อย่างเชื่อถือได้ OpenAI บอกว่ายอมไม่สร้างซูเปอร์อินเทลลิเจนซ์เลยดีกว่าสร้างแบบที่มนุษย์เสียการควบคุม แต่ผู้วิจารณ์ชี้ว่ายังไม่มีตัวเลขเพดานจริงหรือผู้บังคับใช้",
+    "category": "policy",
+    "importance": "normal",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "context_th": "ออกมาไม่กี่ชั่วโมงหลัง Anthropic ประกาศเลื่อนเทรนโมเดลและเรียกร้องกฎหมายชะลอ AI ในวันเดียวกัน (30 พ.ย.)"
+  },
+  {
+    "source": "CNBC",
+    "title_th": "Amazon เปิดตัว Ergo โมเดลเขียนโค้ดแบบ open-weight ขนาด 1.1 ล้านล้านพารามิเตอร์ ดาวน์โหลดไปรันเองได้",
+    "summary_th": "ในงาน AWS re:Invent Amazon เปิดตัว Ergo โมเดลแบบ mixture-of-experts ที่ออกแบบมาให้ AI agent เขียนและแก้โค้ดได้เอง รับข้อมูลได้ถึง 1 ล้านโทเคน (ใส่โค้ดทั้งโปรเจกต์ใหญ่ๆ ได้ในครั้งเดียว) เปิดน้ำหนักให้โหลดบน Hugging Face และใช้ผ่าน Bedrock ได้ที่ราว 1 ดอลลาร์ต่อล้านโทเคนขาเข้า Amazon อ้างว่าเป็นโมเดลเปิดของสหรัฐฯ ที่เก่งโค้ดที่สุด และเริ่มทดลองใส่ในเครื่องมือเขียนโค้ด Kiro แล้ว แต่ไลเซนส์ไม่ได้เปิดเสรีทั้งหมด ผู้ให้บริการที่รายได้เกิน 20 ล้านดอลลาร์ต้องทำสัญญาแยก",
+    "category": "model_release",
+    "importance": "normal",
+    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Google ถอยเรื่องใช้ประวัติค้นหาเทรน AI — เพิ่มปุ่มปิดแยกได้โดยไม่ต้องลบประวัติ",
+    "summary_th": "เดิมผู้ใช้ที่ไม่อยากให้ประวัติการค้นหาถูกเอาไปเทรน AI ต้องปิดประวัติทั้งหมด ตอนนี้ Google เพิ่มตัวเลือกใหม่ในหน้า Search Services History ให้เก็บประวัติไว้ใช้ต่อได้ แต่ไม่ให้กิจกรรมใหม่ใน Search, Maps และ Shopping ถูกนำไปเทรนโมเดล generative AI การเปลี่ยนนี้มาหลังถูกกลุ่มคุ้มครองผู้บริโภควิจารณ์และสำนักงานกฎหมายเริ่มสอบสวน จะทยอยเปิดทั่วโลกในอีกไม่กี่เดือน",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Nvidia คุมเข้มชิป บังคับลูกค้า neocloud นอกสหรัฐฯ ติดซอฟต์แวร์ติดตาม GPU",
+    "summary_th": "Nvidia จะบังคับให้ผู้ให้บริการคลาวด์ GPU (neocloud) นอกสหรัฐฯ รันเครื่องมือ Fleet Intelligence ที่ตรวจกิจกรรมของ GPU หลังติดตั้ง และให้ข้อมูลยืนยันได้ว่าชิปอยู่ที่ไหน เพื่อให้หน่วยงานกำกับตรวจสอบได้ว่าชิปไม่ถูกลักลอบไปใช้ในพื้นที่ต้องห้าม พร้อมตั้งตำแหน่ง Chief Compliance Officer และ Chief Security Officer ใหม่ ขณะที่ Jensen Huang เตรียมไปให้ปากคำต่อสภาคองเกรส",
+    "category": "policy",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "context_th": "สืบเนื่องจากที่สหรัฐฯ คุมเข้มการส่งออกชิปเพื่อกันบริษัทจีนเข้าถึงคอมพิวต์ระยะไกล (ข่าว 16 พ.ย.) และข่าวชิป Blackwell ต้องห้ามโผล่ในดาต้าเซ็นเตอร์เซี่ยงไฮ้"
+  },
+  {
+    "source": "NASA",
+    "title_th": "ยาน Cygnus XL ถึงสถานีอวกาศแล้ว แขนกลจับสำเร็จ ขนเสบียงกว่า 5 ตัน",
+    "summary_th": "นักบินอวกาศ Jessica Watkins ใช้แขนกล Canadarm2 จับยานขนส่ง Cygnus XL ของ Northrop Grumman (ภารกิจ NG-25) เมื่อ 1 ธ.ค. ตีสองครึ่งตามเวลาฝั่งตะวันออกสหรัฐฯ ก่อนศูนย์ควบคุมจะนำยานไปติดกับโมดูล Unity ยานลำนี้ขนเสบียงและงานทดลองราว 11,000 ปอนด์ ตั้งชื่อเป็นเกียรติแก่ Jim Lovell นักบินอวกาศ Apollo 13 ผู้ล่วงลับ และจะอยู่ที่สถานีถึงพฤษภาคม 2027",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+    "context_th": "ต่อจากที่ Falcon 9 ส่งยาน Cygnus XL ขึ้นจากแหลมคานาเวอรัลเมื่อ 29 พ.ย."
+  },
+  {
+    "source": "Space.com",
+    "title_th": "ครั้งแรกในรอบ 4 ปี SpaceX ไม่ส่งดาวเทียม Starlink ด้วย Falcon 9 เลยตลอดเดือนพฤศจิกายน",
+    "summary_th": "SpaceX ไม่มีเที่ยวบิน Falcon 9 ขน Starlink เลยในเดือนพฤศจิกายน เป็นครั้งแรกนับจาก พ.ย. 2022 แม้ Falcon 9 ยังบินภารกิจความมั่นคงให้รัฐบาลสหรัฐฯ 6 เที่ยว และส่งยาน Cygnus XL ไปสถานีอวกาศ สาเหตุหลักคือ SpaceX กำลังย้ายงานส่ง Starlink ไปให้ Starship ซึ่งขนดาวเทียมรุ่น V3 ที่ใหญ่เกินกว่า Falcon 9 จะรับได้ สะท้อนแผนค่อยๆ ปลดระวาง Falcon 9 และ Falcon Heavy",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch"
+  }
+]
