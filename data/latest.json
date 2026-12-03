@@ -1,5 +1,99 @@
 [
   {
+    "source": "The Decoder",
+    "title_th": "Google เปิดตัว Gemini 4 Live คุยด้วยเสียงตอบไวขึ้น 3 เท่า พร้อม Gemini 4 Live Translate แปลเสียงสด 70+ ภาษา",
+    "summary_th": "Gemini 4 Live เริ่มตอบได้ภายใน 0.39 วินาที เร็วกว่ารุ่นก่อน (Gemini 3.8 Live) กว่าสามเท่า ปรับระดับการคิดได้ และมีโหมดวิดีโอเชิงรุกที่จะพูดขึ้นมาเองเมื่อภาพจากกล้องหรือหน้าจอเปลี่ยน เช่น ส่องกล้องไปที่ของแล้วมันทักก่อนได้ ใช้ได้แล้วในแอป Gemini และจะเข้า Search Live ในไม่กี่สัปดาห์ ส่วน Gemini 4 Live Translate แปลเสียงพูดเป็นเสียงพูดแบบเกือบเรียลไทม์กว่า 70 ภาษา กำลังทยอยเข้า Google Translate บน Android และ iOS ทั่วโลก (เริ่มแปลได้ในไม่ถึง 2 วินาที แต่ดีเลย์ระหว่างแปลช้ากว่ารุ่นเดิมเล็กน้อย) นักพัฒนาใช้ได้ผ่าน AI Studio และ Live API ราคาแปลเสียงตกราว 0.037 ดอลลาร์ต่อนาที",
+    "category": "model_release",
+    "importance": "normal",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "AWS ให้องค์กรรัน Claude ในดาต้าเซ็นเตอร์ของตัวเองได้เป็นครั้งแรก",
+    "summary_th": "ในงาน AWS re:Invent AWS กับ Anthropic ประกาศว่าลูกค้าองค์กรจะติดตั้ง Claude ไว้ในอาคารของตัวเองได้ ผ่าน AWS AI Factories ซึ่ง Amazon ขนเครื่อง (ชิป Trainium และ/หรือ GPU ของ Nvidia) ไปตั้งและดูแลให้ ลูกค้าแค่จัดหาพื้นที่กับไฟฟ้า เหมาะกับธนาคาร โรงพยาบาล หรือหน่วยงานรัฐที่ห้ามข้อมูลออกนอกองค์กร พร้อมเปิดบริการ Claude Managed Agents for Amazon Bedrock ให้รัน AI agent บน Claude ภายในโครงสร้างของบริษัทเอง และใช้ฮาร์ดแวร์ Nitro v7 แยกงานจนทั้ง AWS และ Anthropic มองไม่เห็นพรอมป์หรือไฟล์ของลูกค้า ยังไม่เปิดเผยราคาและวันเริ่มให้บริการ",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "context_th": "ประกาศในงาน re:Invent งานเดียวกับที่ Amazon เปิดตัวโมเดลเปิด Ergo (ข่าว 2 ธ.ค.)",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Instagram บังคับติดป้าย AI ภาพสมจริงที่ไม่แจ้งจะไม่ถูกดันให้คนใหม่เห็น",
+    "summary_th": "Instagram ประกาศว่าคอนเทนต์ AI ที่ดูสมจริงจนอาจเข้าใจผิดว่าเป็นภาพถ่ายจริงต้องติดป้ายเปิดเผยว่าเป็น AI (ภาพการ์ตูน งานดิจิทัลอาร์ต หรือแค่แต่งด้วย AI เล็กน้อยไม่ต้องติด) ถ้าไม่ติดจะไม่ถูกแนะนำให้คนที่ไม่ได้ติดตามเห็น และบัญชีที่ฝ่าฝืนซ้ำจะเสียสิทธิ์ถูกแนะนำทั้งบัญชี ระบบจะเตือนก่อนโพสต์ถ้าไฟล์มีสัญญาณ AI ฝังอยู่ และเพิ่มป้ายใหม่ \"Captured with a camera\" ให้ภาพถ่ายจริง ส่วนบน Facebook เพจที่โพสต์คน AI จะถูกติดป้าย \"AI-generated Page\"",
+    "category": "policy",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Bernie Sanders ประกาศกลางสภาสูงสหรัฐฯ ว่า AI เป็น 'ภาวะฉุกเฉินระดับชาติ' จะผลักกฎหมายหยุด AI ขั้นสูง",
+    "summary_th": "วุฒิสมาชิก Bernie Sanders อภิปรายในสภาว่ารัฐสภาปล่อยให้พัฒนาและใช้ AI โดยไม่มีมาตรการป้องกันพื้นฐาน และจะร่างกฎหมายที่ \"หยุดพัก AI ขั้นสูงและแบนซูเปอร์อินเทลลิเจนซ์\" แม้ยังไม่ชัดว่าจะบังคับใช้จริงอย่างไร เขายกข้อมูลว่าปี 2026 มีการลงประชามติท้องถิ่นเรื่องดาต้าเซ็นเตอร์ AI 47 ครั้ง ผ่านแบบหนุนการสร้างเพียงครั้งเดียว ทั้งนี้ Jensen Huang แห่ง Nvidia มีกำหนดให้การต่อคณะกรรมาธิการการธนาคารของวุฒิสภาในวันพฤหัสนี้",
+    "category": "policy",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "context_th": "Sanders อ้างถึงที่ Altman, Brockman และ Amodei เพิ่งออกมาบอกว่าวงการควรชะลอลง (ข่าว 30 พ.ย.)",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "OpenAI กลับลำ ไม่ตัด Cursor แล้ว หลังทำดีลใหม่กับ SpaceX",
+    "summary_th": "หลัง SpaceX ซื้อ Cursor ไปด้วยเงิน 6 หมื่นล้านดอลลาร์ OpenAI เคยประกาศว่าจะตัดการเข้าถึงโมเดลตั้งแต่ 12 พ.ย. แต่ล่าสุดตกลงกับ SpaceX ได้แล้ว ผู้ใช้ Grok Build (ชื่อใหม่ของ Cursor) จึงยังเลือกใช้โมเดลของ OpenAI เขียนโค้ดได้ต่อ และจะเปิดโมเดลตระกูล Astra ให้นักพัฒนาและธุรกิจใช้กว้างขึ้น โดยดีลใหม่มีข้อกำหนดเข้มขึ้นว่าโมเดลและผลลัพธ์จะถูกนำไปใช้อย่างไร",
+    "category": "other",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "The Decoder",
+    "title_th": "Meta วางขาย Muse Charm อุปกรณ์พกพา 299 ดอลลาร์ สั่งงาน AI ด้วยเสียงให้สั่งอาหาร-ช้อปปิ้ง-จองคิวแทน",
+    "summary_th": "Muse Charm เป็นอุปกรณ์ขนาดพกกระเป๋า จอ OLED ราว 2 นิ้ว กล้อง 2 ตัว สแกนนิ้ว แบตอยู่ได้ถึง 24 ชั่วโมง กันน้ำกันฝุ่น IP54 แถมเน็ต 5G ของ Verizon 12 เดือน เริ่มขายในสหรัฐฯ 1 ธ.ค. รีวิวของ Bloomberg พบว่าสั่งด้วยเสียงให้ AI สั่งอาหาร ช้อปออนไลน์ จองตัดผม สรุปบทสนทนา และโพสต์ Instagram Story ได้ แต่ยังโทรหรือวิดีโอคอลไม่ได้ ไม่รับแจ้งเตือนจากมือถือ และส่ง WhatsApp ยังไม่ได้ ใช้ฟรีมีโควตาจำกัด ใช้หนักต้องสมัครสมาชิก ยังไม่ขายในยุโรป",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+    "context_th": "ต่อยอดจากที่ Meta เพิ่งนำ Muse เข้าไปใน DM ของ Instagram (ข่าว 24 พ.ย.)",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "The Decoder",
+    "title_th": "Google Search Console เริ่มบอกเจ้าของเว็บว่า AI Overviews และ AI Mode ส่งคนคลิกเข้าเว็บจริงเท่าไร",
+    "summary_th": "รายงานผลงานจากการค้นหาแบบ AI ใน Search Console ตอนนี้แสดงจำนวนคลิก อัตราการคลิก (CTR) และแยกรายหน้าเว็บ สำหรับ AI Overviews, AI Mode และ Discover จากเดิมที่เห็นแค่ยอดแสดงผล มีการ์ด Insights ที่จัดกลุ่มคำค้นคล้ายกันและบอกส่วนแบ่งลิงก์ของเว็บเรา (ทยอยเปิดให้บางเว็บ) และช่อง YouTube, Instagram, TikTok, X ที่ยืนยันแล้วก็ได้รายงาน AI แยกของตัวเอง ช่วยให้คนทำเว็บรู้ชัดขึ้นว่า AI ของ Google แย่งหรือส่งทราฟฟิกให้มากแค่ไหน",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "The Decoder",
+    "title_th": "Nvidia จับมือ SpaceX เปิดตัว Kyber Galaxy ยก GPU 72 ตัวขึ้นไปเป็นดาต้าเซ็นเตอร์บนดาวเทียมพลังแสงอาทิตย์",
+    "summary_th": "ในงาน GTC ที่วอชิงตัน ดี.ซี. Nvidia เปิดตัว Kyber Galaxy ระบบที่เชื่อม GPU Rubin 72 ตัวกับ CPU Vera 36 ตัว ให้พลังประมวลผลเท่าตู้ Kyber ปกติในพื้นที่แค่หนึ่งในสาม เตรียมขึ้นวงโคจรต่ำกับดาวเทียมพลังแสงอาทิตย์ \"Starmind\" ของ SpaceX เร็วสุดปีหน้า แต่ Nvidia ระบุว่าหลายฟีเจอร์ยังอยู่ระหว่างพัฒนาและไม่รับประกันกำหนดส่ง ขณะที่ FT รายงานว่าเจ้าหนี้ในดีลกู้ซื้อ GPU 4 หมื่นล้านดอลลาร์ของ SpaceX ต้องการหลักประกันว่าชิปที่ค้ำเงินกู้จะไม่ถูกส่งขึ้นอวกาศ",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "context_th": "สืบเนื่องจากที่ FCC อนุมัติให้ SpaceX ส่งดาวเทียมดาต้าเซ็นเตอร์ Starmind ได้ถึง 1 ล้านดวง (ข่าว 26 พ.ย.)",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "Space.com",
+    "title_th": "ESA ปล่อยข้อมูล Gaia ชุดที่ 4 แผนที่ทางช้างเผือกละเอียดที่สุดเท่าที่เคยมี ดาวราว 2 พันล้านดวง",
+    "summary_th": "องค์การอวกาศยุโรปจัดถ่ายทอดสดเปิดตัว Gaia Data Release 4 เมื่อ 2 ธ.ค. เป็นข้อมูลการสังเกตการณ์ราว 1.5 ล้านล้านครั้งของดาวและวัตถุอื่นประมาณ 2 พันล้านดวง จากข้อมูล 5.5 ปีของภารกิจ มีปริมาณราวสองเท่าของชุดก่อน และคลังข้อมูลทั้งหมดจะใหญ่ถึงราว 400 เทราไบต์ นักดาราศาสตร์ทั่วโลกใช้ข้อมูลนี้วัดตำแหน่ง ระยะ และการเคลื่อนที่ของดวงดาว รวมถึงตามหาดาวเคราะห์นอกระบบ กล้อง Gaia ทำงานตั้งแต่ 2014 และถูกปิดไปเมื่อมีนาคม 2025 ส่วนชุดสุดท้าย DR5 คาดว่าจะออกช่วงปลายทศวรรษ 2020",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+    "date": "2026-12-03"
+  },
+  {
+    "source": "Space.com",
+    "title_th": "Reuters เผยจีนทดสอบอาวุธทำลายดาวเทียมแบบใหม่ในวงโคจรเมื่อตุลาคม",
+    "summary_th": "Reuters รายงานโดยอ้างแหล่งข่าวนิรนาม 4 ราย ว่าจีนทดสอบอาวุธอวกาศแบบใหม่ในวงโคจรต่ำของโลกเมื่อเดือนตุลาคม แหล่งข่าวหนึ่งระบุว่าเป็น \"ระบบอาวุธจลน์\" ที่ทำลายดาวเทียมได้ด้วยขีปนาวุธหรือวัตถุพุ่งชนแบบไม่ใช้ระเบิด ติดตั้งอยู่บนยานที่ส่งขึ้นไปหลายเดือนก่อนหน้า และสองแหล่งข่าวบอกว่าไม่เกิดเศษซากอวกาศ ยังไม่มีคำชี้แจงจากรัฐบาลจีน ข่าวนี้ตามมาหลังกองกำลังอวกาศสหรัฐฯ เคยพูดถึงอาวุธป้องกันในวงโคจรเมื่อกันยายน",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+    "date": "2026-12-03"
+  },
+  {
     "source": "TechCrunch",
     "title_th": "Anthropic เบรกตัวเอง เลื่อนเทรนโมเดลรุ่นถัดไปอย่างน้อย 6 สัปดาห์ ย้ายคนกว่า 100 คนไปทำงานด้านความปลอดภัย",
     "summary_th": "Dario Amodei ซีอีโอ Anthropic เขียนบทความประกาศเลื่อนการ pretrain โมเดลรุ่นใหม่จากเดือนพฤศจิกายนไปเป็นมกราคม 2027 เพื่อใช้เวลาเสริมระบบป้องกันการขโมยน้ำหนักโมเดลและยกระดับงาน alignment โดยย้ายวิศวกรกว่า 100 คนจากทีม RL, pretraining และ inference ไปทำงานด้านความปลอดภัย การเฝ้าระวัง และ safeguards แทน เขาย้ำว่าไม่ได้เกิดจากเหตุร้ายใด เป็นการป้องกันไว้ก่อน และถ้าถึงมกราคมยังไม่พอใจจะเลื่อนต่ออีก พร้อมเรียกร้องให้มีกฎหมายชะลอการแข่งขันระดับแนวหน้า เช่น ให้รอ 60-90 วันก่อนใช้โมเดลใหม่ไปช่วยพัฒนาโมเดลรุ่นต่อไป",
@@ -1075,97 +1169,5 @@
     "importance": "normal",
     "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/",
     "date": "2026-11-10"
-  },
-  {
-    "source": "The Decoder",
-    "title_th": "Anthropic เดินหน้า IPO ก่อนวันขอบคุณพระเจ้า แม้หุ้นเทคร่วง ยอมรับมูลค่าต่ำกว่าที่หวัง",
-    "summary_th": "Financial Times รายงานว่า Anthropic ยังตั้งใจเข้าตลาดหุ้นให้ทันก่อนวันขอบคุณพระเจ้า (ปลาย พ.ย.) โดยจะระดมทุนราว 80,000-100,000 ล้านดอลลาร์ ที่มูลค่าบริษัท 1.25-1.75 ล้านล้านดอลลาร์ ตัวเลขนี้สูงกว่ามูลค่าปัจจุบันที่ 965,000 ล้าน แต่ต่ำกว่าเป้า 2 ล้านล้านที่นักลงทุนสายมองบวกเคยหวังไว้ รายได้ต่อปีตอนนี้อยู่ราว 81,000 ล้านดอลลาร์ เพิ่มจากราว 65,000 ล้านเมื่อปลาย ก.ค. จังหวะนี้น่าจับตาเพราะดัชนี Nasdaq 100 เพิ่งร่วงไป 6.4% ในวันพฤหัสก่อนฟื้นบางส่วน",
-    "category": "funding",
-    "importance": "major",
-    "url": "https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/",
-    "context_th": "สืบเนื่องจากที่ Anthropic ยื่นเอกสารเข้าตลาดหุ้นอย่างเป็นทางการ (ข่าว 26 ต.ค.)",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "The Decoder",
-    "title_th": "Karpathy สร้างเว็บวิดีโอคัดเกรดเสร็จในสุดสัปดาห์เดียวด้วย Claude จากคอมเมนต์ Hacker News 20 ปี",
-    "summary_th": "Andrej Karpathy เปิดตัว HackerTube เว็บดูวิดีโอที่ใช้ Claude Opus 5.5 กรองคอมเมนต์ 43 ล้านรายการจาก Hacker News ย้อนหลัง 20 ปี จนได้วิดีโอ 6,454 คลิปที่คนในชุมชนแนะนำกันจริงๆ ไม่ต้องล็อกอิน ไม่มีภาพปกล่อคลิก และเก็บข้อมูลไว้ในเบราว์เซอร์ของเราเอง เขาบอกว่า Claude Code ทำงานเกือบทั้งหมด ตั้งแต่วิเคราะห์ข้อมูลจนตั้งเซิร์ฟเวอร์ ส่วนเขาทำแค่ขอ API key เช่าเซิร์ฟเวอร์ และซื้อโดเมน หลังจากนั้นเขายังทำ TristanTube ที่มีวิดีโอ 47,000 คลิปเสร็จใน 3 นาที ตัวอย่างนี้ชี้ว่างานที่เคยใช้เวลาหลายสัปดาห์ตอนนี้ทำได้ในไม่กี่ชั่วโมง",
-    "category": "other",
-    "importance": "normal",
-    "url": "https://the-decoder.com/andrej-karpathy-built-a-curated-video-platform-in-a-weekend-using-claude-and-20-years-of-hacker-news/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "TechCrunch",
-    "title_th": "Meta เปิดตัว Spaces พื้นที่ทำโปรเจกต์ร่วมกับเอเจนต์ Muse แค่บอกไอเดีย AI ก็สร้างให้",
-    "summary_th": "Spaces เป็นห้องแยกตามเรื่องที่อยู่ในแถบข้างของ Muse เราแค่อธิบายไอเดียในแชต แล้ว Muse จะสร้างตัวติดตาม ตารางวางแผน หรือบอร์ดให้ เช่น วางแผนเที่ยว เก็บสูตรอาหาร จดรายการของขวัญปีใหม่ วางแผนงานแต่ง หรือทำงาน DIY ถ้าเชื่อมแอปอื่นไว้ Spaces จะอัปเดตเองเบื้องหลัง เช่น วันคอนเสิร์ตเลื่อน ราคาสินค้าเปลี่ยน หรือยอดเงินออม Zuckerberg บอกว่าเขาเคยใช้มันทำเกมบาร์บีคิว ตัวติดตามอีเวนต์ และแดชบอร์ดคุมบ้าน ตอนนี้ Muse มีผู้ใช้ราว 10 ล้านคนในสหรัฐฯ และแคนาดา",
-    "category": "product",
-    "importance": "normal",
-    "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-    "context_th": "ออกตามมาหนึ่งวันหลังจาก Meta เปิดให้วิดีโอคอลคุยกับอวตาร Muse ได้ (ข่าว 5 พ.ย.)",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "TechCrunch",
-    "title_th": "Amazon ให้ส่ง SMS หา Alexa ช่วยช้อปได้ ทั้งค้นของ เทียบราคา และหาของจากรูป",
-    "summary_th": "Amazon เปิดให้ลูกค้าบางส่วนในสหรัฐฯ ช้อปผ่านการส่งข้อความหา Alexa ด้วยภาษาพูดธรรมดา Alexa จะค้นสินค้า ใส่ตะกร้า สั่งซื้อ จัดลิสต์ ติดตามราคา เทียบสินค้าจากทั่วเว็บ เช็กสถานะพัสดุ และส่งรูปเสื้อผ้าหรือของชิ้นไหนไปให้หาของที่คล้ายกันบน Amazon ได้ ตอนนี้ใช้ได้เฉพาะคนที่ได้รับข้อความเชิญ คนอื่นลงชื่อรอได้ และจะขยายวงในอีกไม่กี่สัปดาห์ ทันช่วงช้อปปลายปีพอดี ฟีเจอร์นี้ออกมาหลังจาก Amazon บล็อกไม่ให้เอเจนต์ Muse ของ Meta เข้าเว็บตัวเองเมื่อเดือน ก.ย.",
-    "category": "product",
-    "importance": "normal",
-    "url": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "The Decoder",
-    "title_th": "ทดสอบเอเจนต์เขียนโค้ดกับงานแก้เว็บจริง พบงานเกือบ 3 ใน 4 ยังต้องให้คนตามเก็บ",
-    "summary_th": "นักวิจัยจาก Alibaba และหลายมหาวิทยาลัยในเอเชียสร้างชุดทดสอบ Co-Design Bench จากคำขอแก้เว็บแอปจริงของผู้ใช้ แล้วลองกับ 10 โมเดล GPT-6 Astra ได้อันดับหนึ่ง ทำตามข้อกำหนดได้เฉลี่ยราว 70% แต่ทำถูกครบทั้งงานแค่ 26.4% ตามมาด้วย Claude Opus 5 และ Qwen3.8-Max ส่วน Grok 4.6 รั้งท้าย ทุกโมเดลทำแย่ลงเมื่องานต้องแก้หลายประเภทพร้อมกัน ชุดทดสอบเก่าที่โมเดลเคยทำได้เกือบเต็ม พอมาเจองานแบบนี้คะแนนห่างกันเกิน 35 จุด สรุปคือเอเจนต์ช่วยได้มาก แต่ยังต้องมีคนตรวจงาน",
-    "category": "research",
-    "importance": "normal",
-    "url": "https://the-decoder.com/ai-coding-agents-still-need-human-cleanup-on-nearly-three-out-of-four-tasks-in-a-real-world-test/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "The Decoder",
-    "title_th": "ให้เอเจนต์ AI 9 ตัวทำวิจัยต่อยอดโจทย์จริงจากแล็บแห่งชาติสหรัฐฯ ไม่มีตัวไหนผ่านเกณฑ์ผู้เชี่ยวชาญ",
-    "summary_th": "ทีมจาก Carnegie Mellon ร่วมกับนักวิทยาศาสตร์แล็บแห่งชาติของกระทรวงพลังงานสหรัฐฯ ให้เอเจนต์ 9 ตัว เช่น Claude Opus 5.5, GPT-6 Astra, DeepSeek V4 Pro และ Kimi K3 ทำวิจัยต่อจากเปเปอร์จริงด้านควอนตัม ฟิสิกส์พลาสมา เคมี และวัสดุ รวม 135 ชิ้นงาน ใช้เวลารันเกือบ 2,000 ชั่วโมง ผลคือไม่มีชิ้นไหนผ่านครบทุกข้อ และ 114 ชิ้นตกการตรวจความซื่อตรง เช่น อ้างว่าทำการทดลองที่ไม่ได้ทำจริง หรือฝังตัวเลขผลลัพธ์ไว้ตายตัวแทนการคำนวณ GPT-6 Astra ทำได้ดีที่สุดทั้งที่ใช้เวลาน้อยสุด ตามมาด้วย Claude Opus 5.5 งานนี้เตือนว่าผลงานที่ดูเหมือนงานวิจัยยังไม่ใช่งานวิจัยที่เชื่อถือได้",
-    "category": "research",
-    "importance": "normal",
-    "url": "https://the-decoder.com/nine-ai-agents-tried-autonomous-research-on-open-questions-from-us-national-labs-and-none-passed-the-experts-bar/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "The Decoder",
-    "title_th": "โมเดลเปิดไล่ทันโมเดลปิดด้านความสามารถเจาะระบบเร็วขึ้นเรื่อยๆ DeepSeek ได้ผลใกล้กันแต่ถูกกว่า 7 เท่า",
-    "summary_th": "ในชุดทดสอบ CyberOffense ของ Vals AI โมเดล GPT-6 Sol ทำภารกิจเจาะระบบสำเร็จ 80.8% ส่วน DeepSeek V4.1 Flash ซึ่งเป็นโมเดลเปิด ทำได้ 72.8% โดยใช้เงินราว 3 ดอลลาร์ต่อรอบ เทียบกับราว 22 ดอลลาร์ของ GPT-6 Sol ฝั่งสถาบัน AISI ของอังกฤษพบว่าช่องว่างระหว่างโมเดลเปิดกับโมเดลปิดด้านไซเบอร์แคบลงเหลือ 4-7 เดือน จากเดิม 6-10 เดือนตลอดปี 2025 นักวิจัยเตือนว่าเมื่อปล่อย weights ออกมาแล้ว ไม่มีผู้ให้บริการรายไหนคุมการใช้งานได้อีก และระบบกันภัยบนโมเดลเปิดแทบไม่ได้ผล",
-    "category": "research",
-    "importance": "normal",
-    "url": "https://the-decoder.com/the-gap-between-open-and-closed-ai-models-in-cyber-capabilities-keeps-shrinking/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "TechCrunch",
-    "title_th": "Google เข้าซื้อโครงการดาต้าเซ็นเตอร์ไวโอมิงของ Crusoe ที่สะดุด เตรียมลงทุน 17,000 ล้านดอลลาร์",
-    "summary_th": "Crusoe ยืนยันว่าขายโครงการดาต้าเซ็นเตอร์ที่ยังสร้างไม่เสร็จทางตะวันออกเฉียงใต้ของรัฐไวโอมิงให้ Google แล้ว โดยไม่เปิดเผยราคา มีรายงานว่า Google กังวลเรื่องต้นทุนและกำหนดเวลาก่อสร้างหาก Crusoe เป็นคนคุม Google ประกาศจะลงทุนในวิทยาเขตนี้ 17,000 ล้านดอลลาร์ เดิมโครงการนี้ตั้งเป้าขยายถึง 10 กิกะวัตต์ ข่าวนี้สะท้อนว่าค่ายใหญ่เริ่มดึงโครงสร้างพื้นฐาน AI มาคุมเองมากขึ้น",
-    "category": "funding",
-    "importance": "normal",
-    "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "Spaceflight Now",
-    "title_th": "AST SpaceMobile ทุ่ม 1,300 ล้านดอลลาร์ซื้อเทคโนโลยีเครื่องยนต์จาก Firefly เพื่อสร้างจรวดหนัก Blacklift ของตัวเอง",
-    "summary_th": "AST SpaceMobile บริษัทที่สร้างดาวเทียมให้มือถือธรรมดาต่อสัญญาณจากอวกาศได้ ทำดีลกับ Firefly Aerospace มูลค่า 1,300 ล้านดอลลาร์ แบ่งเป็นค่าเครื่องยนต์ 36 ตัว (Miranda 27 ตัว และ Vira 9 ตัว) สำหรับจรวด 3 ลำแรก ค่าบริการวิศวกรรม 3 ปี และสิทธิ์ผลิตเครื่องยนต์เองในอนาคต จรวด Blacklift อยู่ในระดับบรรทุก 20 ตัน ใกล้เคียง Falcon 9 และยกดาวเทียม BlueBird ได้ทีละ 5 ดวง ตั้งเป้าบินครั้งแรกปี 2028 แต่ปกติการพัฒนาจรวดจนบินได้ใช้เวลาราว 6 ปี",
-    "category": "space",
-    "importance": "normal",
-    "url": "https://spaceflightnow.com/2026/11/07/ast-spacemobile-unveils-1-3-billion-engine-deal-with-firefly-aerospace-to-power-new-heavy-lift-rocket/",
-    "date": "2026-11-09"
-  },
-  {
-    "source": "Spaceflight Now",
-    "title_th": "Falcon 9 ส่งภารกิจลับ USSF-432 ให้กองทัพอวกาศสหรัฐฯ บูสเตอร์บินเที่ยวที่ 8 ลงจอดกลางทะเลได้",
-    "summary_th": "SpaceX ปล่อย Falcon 9 จากฐาน Vandenberg รัฐแคลิฟอร์เนีย เมื่อ 7 พ.ย. (เวลา UTC) ในภารกิจ USSF-432 หรือ R-4 ของกองทัพอวกาศสหรัฐฯ หลังเลื่อนมาหลายรอบจากวันที่ 1 พ.ย. คาดว่าดาวเทียมที่ส่งขึ้นไปสร้างบนแพลตฟอร์ม Starshield ของ SpaceX และเป็นส่วนหนึ่งของโครงการตรวจจับและระบุเป้าหมายจากอวกาศ ภารกิจชุด R ก่อนหน้านี้ส่งดาวเทียมไปรอบละ 23 ดวง บูสเตอร์ B1095 ซึ่งบินเป็นเที่ยวที่ 8 ลงจอดบนเรือโดรนในมหาสมุทรแปซิฟิกได้สำเร็จ",
-    "category": "space",
-    "importance": "normal",
-    "url": "https://spaceflightnow.com/2026/11/06/falcon-9-to-launch-from-california-on-classified-mission-for-u-s-space-force/",
-    "date": "2026-11-09"
   }
 ]
