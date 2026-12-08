@@ -1,0 +1,77 @@
+[
+  {
+    "source": "NASA",
+    "title_th": "NASA เผยภาพชุดแรกจากกล้องโทรทรรศน์อวกาศ Roman — ภาพเนบิวลาคารีนาพันล้านพิกเซล ถ่ายเสร็จใน 9 ชั่วโมง",
+    "summary_th": "NASA เปิดภาพชุดแรก 7 ภาพจากกล้อง Nancy Grace Roman ในงานประชุม AGU ที่ซานฟรานซิสโก ภาพเด่นคือเนบิวลาคารีนาขนาดพันล้านพิกเซลที่มีดาวราว 2.5 ล้านดวง ใช้เวลาถ่ายแค่ 9 ชั่วโมง และภาพโมเสกใจกลางทางช้างเผือกที่มีดาวราว 300 ล้านดวง นอกจากนี้ยังมีภาพเมฆแมเจลแลนใหญ่ เนบิวลานายพราน กระจุกดาราจักร Abell 3128 และวิดีโอจากเครื่อง Coronagraph ที่บังแสงดาวเพื่อทดสอบการถ่ายภาพดาวเคราะห์นอกระบบโดยตรง จุดเด่นของ Roman คือกวาดถ่ายท้องฟ้าผืนใหญ่ได้เร็วมากในความละเอียดสูง ซึ่งจะเปลี่ยนวิธีทำแผนที่จักรวาลไปเลย",
+    "category": "space",
+    "importance": "major",
+    "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Blue Origin ของ Jeff Bezos ระดมทุนนอกครั้งแรก 10,000 ล้านดอลลาร์ — Nvidia, OpenAI, Amazon ร่วมลง",
+    "summary_th": "Blue Origin ปิดรอบระดมทุนจากภายนอกครั้งแรกมูลค่ากว่า 10,000 ล้านดอลลาร์ (ราว 3.4 แสนล้านบาท) นำโดย Coatue และตัว Bezos เอง โดยมี Amazon, Nvidia และ OpenAI ร่วมลงทุน ดันมูลค่าบริษัทเกิน 140,000 ล้านดอลลาร์ เงินก้อนนี้จะใช้เร่งผลิตจรวด New Glenn และเพิ่มความถี่การปล่อย หลังจรวดลำนี้เพิ่งระเบิดระหว่างทดสอบเมื่อปลายเดือนพฤษภาคม",
+    "category": "funding",
+    "importance": "major",
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+  },
+  {
+    "source": "Space.com",
+    "title_th": "ยาน Tianwen-2 ของจีนเก็บตัวอย่างจากดาวเคราะห์น้อย Kamo'oalewa สำเร็จ — จีนเป็นชาติที่ 3 ที่ทำได้",
+    "summary_th": "ยาน Tianwen-2 จับความเร็วและการหมุนของดาวเคราะห์น้อย Kamo'oalewa ได้เองแบบอัตโนมัติ แล้วยื่นแขนลงไปใช้แปรงและหัวพ่นแก๊สเก็บฝุ่นหินจากพื้นผิว ทำให้จีนเป็นชาติที่ 3 ต่อจากญี่ปุ่นและสหรัฐฯ ที่เก็บตัวอย่างดาวเคราะห์น้อยในอวกาศได้ Kamo'oalewa เป็น 'ดวงจันทร์จิ๋ว' ที่โคจรคู่กับโลก นักวิทยาศาสตร์สงสัยว่าเป็นเศษที่กระเด็นออกมาจากดวงจันทร์ ตัวอย่างนี้จะช่วยพิสูจน์ได้ ยานจะส่งแคปซูลตัวอย่างกลับโลกในปี 2027 ก่อนเดินทางต่อไปยังดาวหาง 311P",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video"
+  },
+  {
+    "source": "The Decoder",
+    "title_th": "สถาบันความปลอดภัย AI อังกฤษพบ GPT-6.2 Astra เจาะเครือข่ายจำลองที่ซับซ้อนได้เองครบ 12 จาก 12 ครั้ง",
+    "summary_th": "UK AI Security Institute ร่วมกับศูนย์ความมั่นคงไซเบอร์อังกฤษ (NCSC) สร้างเครือข่ายจำลองชื่อ Zero Energy ที่ไม่มีช่องโหว่ฝังไว้ให้ล่วงหน้า ผลคือ GPT-6 Astra และ GPT-6.2 Astra เจาะเข้าไปได้ตั้งแต่ครั้งแรกโดยไม่มีคนช่วย และ GPT-6.2 Astra สำเร็จทั้ง 12 รอบ เฉลี่ยค่าใช้จ่ายรอบละ 168 ดอลลาร์ ขณะที่รุ่นเก่า GPT-5.6 Sol ล้มเหลวทุกครั้ง อย่างไรก็ตามการทดสอบปิดระบบป้องกันของโมเดล ไม่มีผู้ป้องกันที่เป็นคน และมีจุดตั้งค่าผิดที่ทำให้เข้าง่ายขึ้น จึงยังไม่เท่ากับการโจมตีในโลกจริง",
+    "category": "research",
+    "importance": "normal",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "Suno เตรียมติดป้ายใหม่ให้เพลงที่ 'มีคนมีส่วนร่วม' — แค่พิมพ์พรอมต์หลายครั้งก็นับ",
+    "summary_th": "Suno ผู้ให้บริการแต่งเพลงด้วย AI จะติดป้ายใหม่ให้เพลงที่สร้างจากหลายพรอมต์หรือหลายเครื่องมือ ว่ามีมนุษย์มีส่วนร่วม แม้ดนตรีทั้งหมดจะเป็น AI สร้างก็ตาม ส่วนเพลงที่ได้จากพรอมต์เดียวควรถูกระบุชัดว่าคนแทบไม่ได้ทำอะไร พร้อมเปิดฟีเจอร์ Linear Notes ลิงก์อ่านอย่างเดียวที่โชว์ขั้นตอนการสร้างเพลงให้แพลตฟอร์มหรือผู้ร่วมงานดูได้ แต่ยังไม่มีอะไรรับประกันว่า YouTube หรือ Spotify จะยอมรับป้ายนี้",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "context_th": "สืบเนื่องจากที่ YouTube ประกาศตัดเพลงที่ทำด้วย AI ล้วนออกจากส่วนแบ่งรายได้สมาชิก (ข่าว 5 ธ.ค.)"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "ผู้ช่วย AI Instinct จับมือ DoorDash — ส่งข้อความสั่งอาหาร ของชำ ของใช้ได้เลยโดยไม่ต้องเปิดแอป",
+    "summary_th": "ผู้ใช้ผู้ช่วย AI Instinct เชื่อมบัญชี DoorDash ครั้งเดียว แล้วสั่งอาหารจากร้าน ของชำ หรือของจากร้านค้าปลีกให้มาส่งถึงบ้านได้แค่พิมพ์ข้อความ ที่น่าสนใจคือมันถ่ายรูปลิสต์ของที่จะซื้อหรือสูตรอาหารแล้วจัดตะกร้าให้เอง หรือดึงวันที่และที่อยู่จากการ์ดเชิญมาใช้สั่งของได้ด้วย แต่ DoorDash เคยเผยว่ายอดสั่งผ่าน AI ภายนอกยังมีแค่หลักร้อยออร์เดอร์ และ Instinct เองก็เคยโดนวิจารณ์เรื่องเข้าถึงข้อมูลส่วนตัวมากเกินไป",
+    "category": "product",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  },
+  {
+    "source": "TechCrunch",
+    "title_th": "ข้อตกลงลับระหว่าง Nvidia กับหน่วยงานกำกับจีน ช่วยให้แล็บ AI จีนอย่าง DeepSeek ไล่ตามทัน",
+    "summary_th": "รายงานชี้ว่าตอนจีนอนุมัติให้ Nvidia ซื้อ Mellanox มีเงื่อนไขที่ไม่เปิดเผย เช่นต้องให้บริษัทจีนเข้าถึงเทคโนโลยีเครือข่ายของ Mellanox ได้ต่อ และห้ามย้ายเทคโนโลยีสำคัญไปสหรัฐฯ ที่อาจโดนคุมส่งออก เทคโนโลยี InfiniBand นี้ถูกโยงว่า DeepSeek ใช้ชดเชยข้อจำกัดของชิป H800 ตอนเทรนโมเดล V3 เรื่องนี้กำลังถูกตรวจสอบหนักในสหรัฐฯ ว่าเข้าข่ายละเมิดกฎคุมการส่งออกหรือไม่",
+    "category": "policy",
+    "importance": "normal",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "context_th": "ต่อเนื่องจากกรณีพบชิป Nvidia Blackwell ที่ห้ามส่งออกโผล่ในดาต้าเซ็นเตอร์เซี่ยงไฮ้ และ Nvidia ดึง Jensen Huang กลับมาเป็น CEO เมื่อปลาย พ.ย."
+  },
+  {
+    "source": "Space.com",
+    "title_th": "SpaceX ปล่อยดาวเทียมอินเทอร์เน็ต OneWeb 32 ดวงให้คู่แข่ง Starlink อย่าง Eutelsat",
+    "summary_th": "จรวด Falcon 9 ขึ้นจากฐานแวนเดนเบิร์ก พาดาวเทียม OneWeb 32 ดวงของ Eutelsat ขึ้นวงโคจร เป็นชุดแรกของการเปลี่ยนดาวเทียมรุ่นใหม่ในเครือข่ายวงโคจรต่ำของ Eutelsat บูสเตอร์ท่อนแรกลงจอดกลับที่ฐาน LZ-4 ได้ และเป็นการปล่อย Falcon 9 ครั้งที่ 128 ของปีนี้ น่าสนใจตรงที่ SpaceX รับจ้างปล่อยดาวเทียมให้คู่แข่งโดยตรงของ Starlink",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg"
+  },
+  {
+    "source": "Space.com",
+    "title_th": "กลุ่มคัดค้านเดินหน้าล้มใบอนุญาตดาวเทียมดาต้าเซ็นเตอร์ 1 ล้านดวงของ SpaceX",
+    "summary_th": "ฝ่ายคัดค้านกำลังพยายามให้มีการทบทวนการอนุมัติของ FCC ที่ให้ SpaceX ส่งดาวเทียมดาต้าเซ็นเตอร์ได้ถึง 1 ล้านดวง โดยยกเรื่องมลพิษในชั้นบรรยากาศและความเสี่ยงชนกันในวงโคจร ผู้เชี่ยวชาญมองว่าศึกนี้ยังไม่จบ เพราะจำนวนดาวเทียมระดับนี้มากกว่าดาวเทียมที่มีอยู่บนฟ้าทั้งหมดตอนนี้หลายเท่า",
+    "category": "space",
+    "importance": "normal",
+    "url": "https://space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+    "context_th": "สืบเนื่องจากที่ FCC ไฟเขียวแผนดาวเทียมดาต้าเซ็นเตอร์ Starmind 1 ล้านดวงของ SpaceX (ข่าว 26 พ.ย.)"
+  }
+]
