@@ -167,3 +167,4 @@
 - 2026-12-03 04:46 UTC [LOCAL PC]: OK: wrote 10 news items, generate.py ok, pushing
 - 2026-12-07 11:45 UTC [LOCAL PC]: OK: wrote 10 news items, generate.py ok, pushing
 - 2026-12-08 06:18 UTC [LOCAL PC]: OK: wrote 9 news items, generate.py ok, pushing
+- 2026-12-16 12:06 UTC [LOCAL PC]: NO NEW NEWS (or AI produced nothing usable) - site rebuilt, heartbeat only
